@@ -15,7 +15,7 @@
 </head>
 <body><main>
 <h1>KISATO Inbox — Privacy Policy</h1>
-<p class="muted">Last updated: 29 December 2026 · Operated by Công Ty Cổ Phần Kiến Trúc Kisato · Contact: <a href="mailto:gizento@gmail.com">gizento@gmail.com</a></p>
+<p class="muted">Last updated: 1 January 2027 · Operated by Công Ty Cổ Phần Kiến Trúc Kisato · Contact: <a href="mailto:gizento@gmail.com">gizento@gmail.com</a></p>
 
 <section>
 <h2>1. What KISATO Inbox is</h2>
@@ -67,6 +67,7 @@
   <li><strong>Webhook server:</strong> hosted on Cloudflare Workers and Cloudflare D1 (Asia-Pacific region). Events are deleted automatically after <strong>30 days</strong>.</li>
   <li><strong>Summary after your Zoom consultation:</strong> when KISATO sends you a personal link to view it, the server keeps the summary, which includes pictures from the conversation, for at most <strong>30 days</strong> from the last time it was created or updated. When the link expires or is withdrawn, you can no longer open it and the summary is deleted from the server. KISATO can see when the link was opened and how many times.</li>
   <li><strong>Draft contract:</strong> the server keeps it for at most <strong>30 days</strong> from the last time it was created or updated, then deletes it. KISATO can see when the link was opened, how many times, and what you answered. What you fill in for printing the contract is moved to KISATO's internal customer record and then deleted from the server, at the latest when the link expires. So that the person in charge can call you back, agree on changes and remind you of the signing day, the server separately keeps your name, phone number, comments and appointment day; these are deleted within 7 days after the contract is settled, and at the latest 120 days after our last exchange. So that the person in charge of the contract understands what your family needs, the server also keeps a copy of your consultation summary, which is deleted at the same time as the contract information. The phone number used to send the Zalo message is deleted from the server once the message arrives, at the latest after about 2 days.</li>
+  <li><strong>Internal assistant:</strong> when KISATO staff ask our assistant on Zalo about your project, the server keeps that exchange for at most <strong>2 days</strong>, tasks given to staff until 7 days after they are done, and the log of who was allowed to view a record for at most <strong>60 days</strong>, then deletes them. We use Anthropic's Claude service to understand the question and write the answer. Phone numbers in the text are hidden before it is sent.</li>
   <li><strong>Consultation records:</strong> stored as files on KISATO's own computer, used only by KISATO staff, kept while we are serving you and for our business records.</li>
 </ul>
 <p>The connection between the webhook server and our computer is protected by a private key. Every event from Meta is checked against Meta's signature before it is stored.</p>
